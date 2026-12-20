@@ -20,7 +20,7 @@ En esta lección:
 Envía el siguiente prompt en tu sesión `space-quiz`:
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with emoji reaction at the end. Center in a narrow column. Single index.html, no server/dependencies. Polished, sans-serif, 14–16px body, prefers-color-scheme. Open in the integrated browser.
+Crea un cuestionario sobre exploración espacial con 10 preguntas, una barra de progreso, un contador de puntuación y respuestas animadas de colores (verde para las correctas y sacudida roja para las incorrectas). Muestra una pantalla de resultados con una reacción emoji al final. Centra el contenido en una columna estrecha. Usa un único `index.html`, sin servidor ni dependencias. Diseña una interfaz pulida con una fuente sans-serif, texto de 14–16 px y compatibilidad con `prefers-color-scheme`. Ábrelo en el navegador integrado.
 ```
 
 Cuando el agente termine, responde a varias preguntas y confirma que:
@@ -42,7 +42,7 @@ Contrae la barra lateral izquierda y el panel del explorador de la derecha y, de
 3. Envía el siguiente prompt:
 
    ```plaintext
-   Make the selected element feel more like a mission-control display. Keep it accessible and preserve the existing light and dark themes.
+   Haz que el elemento seleccionado parezca más una pantalla de control de misión. Mantén la accesibilidad y conserva los temas claros y oscuros existentes.
    ```
 
 4. Observa cómo se actualiza el explorador integrado y comprueba el cambio.

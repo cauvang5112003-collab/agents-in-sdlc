@@ -74,7 +74,7 @@ La transferencia **Go production** empaqueta el agente existente para Foundry. N
 1. En el chat de Copilot de creación del agente, selecciona **Go production**, sustituye el prompt predeterminado por el siguiente y envíalo:
 
    ```text
-   /foundrytk-quick-start Review this agent for deployment readiness, run its tests, then deploy it to my existing tailspin-toys Foundry project. Show me the deployment status and test the deployed agent.
+   `/foundrytk-quick-start` Revisa si este agente está preparado para el despliegue, ejecuta sus pruebas y después impleméntalo en mi proyecto existente `tailspin-toys` de Foundry. Muéstrame el estado del despliegue y prueba el agente desplegado.
    ```
 
    ![Captura de pantalla que muestra las opciones de transferencia del agente AIAgentExpert.](../../../../_images/vscode-go-production-handoff.png)

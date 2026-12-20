@@ -27,7 +27,7 @@ El selector **Harness** muestra Copilot ejecutándose en **Local** o **Cloud**, 
 2. Inicia una nueva sesión y asígnale una funcionalidad independiente con criterios de aceptación claros:
 
    ```plaintext
-   Add a theme picker to the space quiz with three named themes: Deep Space, Launch Pad, and Lunar. Persist the choice in localStorage, keep everything in the single index.html with no dependencies, keep contrast accessible in every theme, and open a pull request when the tests pass.
+   Añade al cuestionario espacial un selector de temas con tres temas: Deep Space, Launch Pad y Lunar. Conserva la elección en `localStorage`, mantén todo en el único `index.html` sin dependencias, conserva el contraste accesible en cada tema y abre una solicitud de incorporación de cambios cuando las pruebas se superen.
    ```
 
 3. Cierra el portátil. El trabajo continúa en GitHub y llega como solicitud de incorporación de cambios.

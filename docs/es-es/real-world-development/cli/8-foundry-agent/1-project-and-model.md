@@ -91,7 +91,7 @@ El agente necesita el catálogo en un archivo que pueda leer. El ejemplo de Tail
 1. Vuelve a Copilot CLI e introduce:
 
     ```text
-    Install the project dependencies, seed the database, then run the existing db:export script. Show me the command output and summarize the shape and grounding limits of db/catalog.json.
+    Instala las dependencias del proyecto, carga los datos iniciales de la base de datos y ejecuta el script existente `db:export`. Muéstrame la salida de los comandos y resume la estructura y los límites de fundamentación de `db/catalog.json`.
     ```
 
     Copilot debería ejecutar el equivalente de:
@@ -126,7 +126,7 @@ El agente necesita un proyecto de Foundry y un modelo desplegado. Usarás la hab
 1. Pide a Copilot que cree el proyecto. Antes de aprobar la creación de recursos, comprueba la suscripción, la región y la cuota seleccionadas, así como el coste estimado:
 
     ```text
-    Use the Microsoft Foundry Skill to create a public Foundry project for this project. Use the resource group rg-tailspin-toys and project name tailspin-toys.
+    Usa la habilidad Microsoft Foundry Skill para crear un proyecto público de Foundry para este proyecto. Usa el grupo de recursos `rg-tailspin-toys` y el nombre de proyecto `tailspin-toys`.
     ```
 
     ![Creación de un proyecto público de Foundry](../../../../_images/cli-8-create-foundry-project.png)
@@ -134,7 +134,7 @@ El agente necesita un proyecto de Foundry y un modelo desplegado. Usarás la hab
 2. Cuando el proyecto esté listo, pide a Copilot que recomiende un modelo:
 
     ```text
-    Use the Microsoft Foundry Skill to recommend two or three current chat models available in the tailspin-toys project for the Backer Concierge acceptance criteria in the issue titled "Add a Backer Concierge assistant for catalog questions". Prioritize low latency, instruction following, grounding fidelity, available quota, and models that aren't approaching retirement. There is no complex math or multi-step planning. Explain the tradeoffs and wait for me to choose a model from the recommended options.
+    Usa la habilidad Microsoft Foundry Skill para recomendar dos o tres modelos de chat actuales disponibles en el proyecto `tailspin-toys` que cumplan los criterios de aceptación de Backer Concierge de la incidencia titulada «Add a Backer Concierge assistant for catalog questions». Prioriza la baja latencia, el seguimiento de instrucciones, la fidelidad de fundamentación, la cuota disponible y los modelos que no estén próximos a la retirada. No se requieren cálculos complejos ni planificación en varios pasos. Explica las ventajas e inconvenientes y espera a que elija un modelo entre las opciones recomendadas.
     ```
 
     Copilot puede pedirte que selecciones un modelo entre las opciones recomendadas.
@@ -146,7 +146,7 @@ El agente necesita un proyecto de Foundry y un modelo desplegado. Usarás la hab
 3. Selecciona un modelo entre las opciones recomendadas y pide a Copilot que lo despliegue. Revisa la capacidad y el coste antes de aprobar el despliegue:
 
     ```text
-    Deploy the model we selected to the tailspin-toys Foundry project and use the model name as the deployment name. Choose an SKU with available quota, ask me to confirm the capacity before deployment. After deployment, show me the deployment status.
+    Despliega el modelo que hemos seleccionado en el proyecto `tailspin-toys` de Foundry y utiliza el nombre del modelo como nombre del despliegue. Elige una SKU con cuota disponible y pídele que confirme la capacidad antes del despliegue. Después, muéstrame el estado del despliegue.
     ```
 
     ![Despliegue del modelo seleccionado](../../../../_images/cli-8-deploy-foundry-model.png)
@@ -195,7 +195,7 @@ Primero, asignarás a la cuenta con la que has iniciado sesión el rol **Foundry
 4. Vuelve a Copilot CLI e introduce:
 
     ```text
-    Use the Microsoft Foundry Skill to test my deployed model directly in the tailspin-toys project without creating an agent. Ground it with content from @db/catalog.json and ask: "I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?" Show me the response and useful metadata like tokens used and response time (only if you can obtain it). Do not change files or create resources.
+    Usa la habilidad Microsoft Foundry Skill para probar directamente mi modelo desplegado en el proyecto `tailspin-toys` sin crear un agente. Fundamenta la respuesta con el contenido de `@db/catalog.json` y pregunta: «I love puzzle games about tracking down bugs. What should I back, and how much funding has it raised?». Muéstrame la respuesta y metadatos útiles, como los tokens utilizados y el tiempo de respuesta (solo si puedes obtenerlos). No cambies archivos ni crees recursos.
     ```
 
     ![Respuesta del modelo de Foundry que recomienda un juego real del catálogo e indica que no hay datos de financiación disponibles](../../../../_images/cli-8-foundry-agent-response.png)

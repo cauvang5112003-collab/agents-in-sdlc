@@ -21,7 +21,7 @@ En esta lección:
 3. Envía el siguiente prompt y deja que el agente investigue sin editar nada:
 
    ```plaintext
-   Plan how to implement this issue. Investigate the existing quiz, list the files you would change, call out risks to accessibility and the single-file constraint, and stop before making any edits.
+   Planifica cómo implementar esta incidencia. Examina el cuestionario existente, enumera los archivos que cambiarías, señala los riesgos para la accesibilidad y la restricción de archivo único y detente antes de realizar modificaciones.
    ```
 
 4. Lee el plan, señala cualquier carencia y apruébalo.

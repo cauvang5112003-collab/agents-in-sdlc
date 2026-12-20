@@ -19,7 +19,7 @@ En esta lección:
 Envía el siguiente prompt en tu sesión de Copilot CLI:
 
 ```plaintext
-Create a space exploration quiz with 10 questions, a progress bar, score counter, and colorful animated feedback (green for correct, red shake for wrong). Show a results screen with an emoji reaction at the end. Single index.html, no server or dependencies. Accessible, keyboard-navigable, and respects prefers-color-scheme.
+Crea un cuestionario sobre exploración espacial con 10 preguntas, una barra de progreso, un contador de puntuación y respuestas animadas de colores (verde para las correctas y sacudida roja para las incorrectas). Muestra al final una pantalla de resultados con una reacción emoji. Usa un único `index.html`, sin servidor ni dependencias. Hazlo accesible, navegable con el teclado y compatible con `prefers-color-scheme`.
 ```
 
 1. Lee el plan propuesto y aprueba los cambios en los archivos.
@@ -30,7 +30,7 @@ Create a space exploration quiz with 10 questions, a progress bar, score counter
 Pide un ajuste concreto para ver cómo se comporta una solicitud acotada:
 
 ```plaintext
-The results screen feels flat. Give it a stronger sense of arrival: animate the score counting up and make the emoji reaction larger. Change nothing else.
+La pantalla de resultados parece plana. Dale una sensación de finalización más intensa: anima el recuento de la puntuación y aumenta el tamaño de la reacción emoji. No cambies nada más.
 ```
 
 1. Vuelve a cargar la página en el explorador y responde a todas las preguntas hasta el final.

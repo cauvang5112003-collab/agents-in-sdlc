@@ -80,7 +80,7 @@ Por supuesto, no basta con leer el código y dar por hecho que funciona. Vamos a
 1. Utiliza la siguiente indicación para pedir a Copilot que inicie la aplicación y abra la página en el lienzo de navegador:
 
     ```plaintext
-    Start the app and open it in the browser canvas.
+    Inicia la aplicación y ábrela en el lienzo del navegador.
     ```
 
 2. En unos instantes, la aplicación se iniciará y se abrirá una ventana de navegador dentro de la aplicación Copilot.
@@ -88,7 +88,7 @@ Por supuesto, no basta con leer el código y dar por hecho que funciona. Vamos a
 4. Cuando termines, pide a Copilot que detenga el servidor de desarrollo que ha iniciado para esta sesión con la indicación siguiente:
 
     ```plaintext
-    Stop the dev server and close the browser canvas.
+    Detén el servidor de desarrollo y cierra el lienzo del navegador.
     ```
 
 ## Abrir y combinar tu primera solicitud de incorporación de cambios

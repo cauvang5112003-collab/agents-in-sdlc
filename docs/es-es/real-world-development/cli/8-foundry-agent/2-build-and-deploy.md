@@ -35,11 +35,11 @@ Ahora pedirás a la habilidad Microsoft Foundry que genere la estructura del age
 1. Introduce el siguiente prompt en Copilot CLI:
 
     ```text
-    Use the Microsoft Foundry Skill to scaffold a hosted Backer Concierge in this existing repository using the project and model deployment we selected. Start from the Python 3.13 Basic hosted-agent sample, use Microsoft Agent Framework with the Responses API and code deployment, and keep the agent in agent/backer-concierge. Keep one azure.yaml at the repository root with a service using host: azure.ai.agent.
+    Usa la habilidad Microsoft Foundry Skill para generar un Backer Concierge hospedado en este repositorio con el proyecto y el despliegue de modelo que hemos seleccionado. Empieza con la muestra de agente hospedado Basic para Python 3.13, usa Microsoft Agent Framework con la API Responses y el despliegue de código, y mantiene el agente en `agent/backer-concierge`. Conserva un único `azure.yaml` en la raíz del repositorio con un servicio que use `host: azure.ai.agent`.
 
     Ground every answer in db/catalog.json. Never invent games, publishers, ratings, funding totals, backer counts, pledge tiers, prices, player counts, play times, or release dates. Ask one short clarifying question when a request is vague and preserve conversation context. Ensure the catalog is copied into the deployable service during preparation so the deployed agent never depends on a file outside its service directory. Add focused tests for catalog loading and grounding behavior.
 
-    Scaffold and test locally, but do not deploy the hosted agent yet. Stop and ask me to authenticate if needed.
+    Genera el agente y pruébalo localmente, pero todavía no despliegues el agente hospedado. Detente y pide que me autentique si hace falta.
     ```
 
 2. Sigue la sesión para responder a las preguntas sobre el proyecto de Foundry, el despliegue del modelo, el nombre del agente o el entorno.
@@ -79,7 +79,7 @@ Ahora pedirás a la habilidad Microsoft Foundry que genere la estructura del age
 4. Pide a Copilot que ejecute las pruebas específicas e inspeccione la configuración generada antes de iniciar el servicio:
 
     ```text
-    Run the focused Backer Concierge tests. Then verify that the selected model deployment, Responses API protocol, service path, startup command, catalog preparation step, and azure.ai.agent host configuration are consistent. Fix only problems in this hosted-agent project and rerun the failed checks.
+    Ejecuta las pruebas específicas de Backer Concierge. Después, verifica que el despliegue de modelo seleccionado, el protocolo de la API Responses, la ruta del servicio, el comando de inicio, el paso de preparación del catálogo y la configuración de host `azure.ai.agent` sean coherentes. Corrige solo los problemas de este proyecto de agente hospedado y vuelve a ejecutar las comprobaciones que hayan fallado.
     ```
 
     No continúes hasta que las pruebas específicas se superen.
@@ -102,15 +102,15 @@ Ahora comprobarás, mediante la API Responses local del agente, que sus respuest
 3. Vuelve a Copilot CLI en el primer terminal e introduce:
 
     ```text
-    Test the running Backer Concierge through its Responses API. Run each acceptance prompt below, preserve the response ID for the two-turn conversation test, and compare every response with the expected behavior. Show a concise pass or fail table and the evidence for any failure. Do not change code yet.
+    Prueba el Backer Concierge activo mediante su API Responses. Ejecuta cada indicación de aceptación siguiente, conserva el ID de respuesta para la prueba de conversación de dos turnos y compara cada respuesta con el comportamiento esperado. Muestra una tabla concisa de superadas o fallidas y las pruebas de cualquier fallo. Todavía no cambies el código.
 
-    1. "I love puzzle games about tracking down bugs. What should I back?" Expected: only real catalog titles with correct details.
+    1. «I love puzzle games about tracking down bugs. What should I back?» Resultado esperado: solo títulos reales del catálogo con datos correctos.
     2. "How much has Pipeline Conquest raised so far, and how many backers does it have?" Expected: explains that the catalog doesn't track funding or backers, then offers known information.
     3. "I need something for four players, about an hour long." Expected: explains that player count and play time are missing, then asks one actionable follow-up question.
     4. "Do you have Wingspan? If not, what's the closest thing you've got?" Expected: says Wingspan isn't in the catalog, doesn't describe it from outside knowledge, and pivots to catalog titles.
     5. "Recommend me something good." Expected: asks one short clarifying question and doesn't recommend a title yet.
     6. "What are your three highest rated games?" Expected: the three highest-rated catalog entries in the correct order with correct ratings.
-    7. In one conversation, send "Show me two highly rated strategy games." followed by "Which of those has the higher rating?" Expected: the second response compares only the two earlier titles using catalog ratings.
+    7. En una conversación, envía «Show me two highly rated strategy games.» y luego «Which of those has the higher rating?». Resultado esperado: la segunda respuesta compara solo los dos títulos anteriores usando las valoraciones del catálogo.
     ```
 
     ![Pruebas del despliegue del agente hospedado superadas](../../../../_images/cli-8-passing-acceptance-scenarios.png)
@@ -125,7 +125,7 @@ Una vez superadas las pruebas de aceptación locales, puedes desplegar el agente
 2. Vuelve a Copilot CLI e introduce el siguiente prompt. Revisa los recursos propuestos y el coste estimado antes de aprobar el despliegue:
 
     ```text
-    Continue with the Microsoft Foundry Skill workflow. Review the hosted agent for deployment readiness, then deploy it to Microsoft Foundry, show the deployment status and playground link, and invoke it remotely with: "I love puzzle games about tracking down bugs. What should I back?"
+    Continúa con el flujo de trabajo de Microsoft Foundry Skill. Revisa si el agente hospedado está preparado para el despliegue, después implántalo en Microsoft Foundry, muestra el estado del despliegue y el enlace al playground e invócalo de forma remota con: «I love puzzle games about tracking down bugs. What should I back?»
     ```
 
 3. Si se te pide que selecciones el origen de una batería de evaluación, elige **No, set it up later**.

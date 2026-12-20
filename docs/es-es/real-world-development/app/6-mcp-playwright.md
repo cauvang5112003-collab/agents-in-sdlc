@@ -53,7 +53,7 @@ La incidencia y tus decisiones de planificación ya están en el contexto. Deté
 1. Utiliza la indicación siguiente para pedir a Copilot que valide la nueva funcionalidad:
 
     ```plaintext
-    Start the app and use Playwright MCP to check filtering against the issue and our plan. Tell me what works and what doesn't, without making changes. Stop the server you started when you're done.
+    Inicia la aplicación y usa Playwright MCP para comprobar el filtrado frente a la incidencia y nuestro plan. Indícame qué funciona y qué no, sin realizar cambios. Cuando hayas terminado, detén el servidor que hayas iniciado.
     ```
 
   > [!NOTE]

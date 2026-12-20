@@ -83,7 +83,7 @@ Como se indicó antes, Copilot CLI invoca automáticamente las habilidades. Como
 1. Pídele a Copilot que cree una PR con el siguiente prompt:
 
     ```
-    Can you please create a pull request for me!
+    ¿Puedes crear una solicitud de incorporación de cambios para mí?
     ```
 
 2. Copilot confirmará la solicitud. Al cabo de unos instantes, verás que Copilot indica que está utilizando la habilidad **make-contribution**.
